@@ -1,6 +1,15 @@
 # Java / Maven
 /target
+/backend/target
 *.iml
 *.class
 /.idea
 /.vscode
+
+# Node / Frontend
+/frontend/node_modules
+/frontend/dist
+/frontend/.vite
+
+# Docker
+*.log
