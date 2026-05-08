@@ -4,6 +4,8 @@ import com.todoapp.model.TodoItem;
 import com.todoapp.repository.TodoRepository;
 import org.springframework.stereotype.Service;
 
+import java.util.Optional;
+
 @Service
 public class TodoService {
 
@@ -15,5 +17,9 @@ public class TodoService {
 
   public TodoItem save(TodoItem todoItem) {
     return todoRepository.save(todoItem);
+  }
+
+  public Optional<TodoItem> findById(Long id) {
+    return todoRepository.findById(id);
   }
 }
