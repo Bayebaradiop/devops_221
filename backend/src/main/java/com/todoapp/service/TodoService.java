@@ -22,4 +22,8 @@ public class TodoService {
   public Optional<TodoItem> findById(Long id) {
     return todoRepository.findById(id);
   }
+
+  public void deleteById(Long id) {
+    todoRepository.deleteById(id);
+  }
 }

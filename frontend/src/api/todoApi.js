@@ -17,3 +17,7 @@ export async function updateTodo(id, todo) {
   });
   return response.json();
 }
+
+export async function deleteTodo(id) {
+  await fetch(`${API_URL}/${id}`, { method: 'DELETE' });
+}
