@@ -1,5 +1,10 @@
 const API_URL = import.meta.env.VITE_API_URL || '/api/todos';
 
+export async function fetchTodos() {
+  const response = await fetch(API_URL);
+  return response.json();
+}
+
 export async function createTodo(todo) {
   const response = await fetch(API_URL, {
     method: 'POST',
